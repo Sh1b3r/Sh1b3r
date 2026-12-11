@@ -1,6 +1,6 @@
 <div align="center">
 
-# Spaniard · Sh1b3r
+# Spaniard
 
 **Frontend & 3D Web Developer · Ukraine**
 
