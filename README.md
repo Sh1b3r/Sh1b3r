@@ -58,11 +58,3 @@ Frontend developer focused on combining engineering rigor with expressive, respo
 | **Styling & Web Platform** | ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=663399) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![PWA](https://img.shields.io/badge/PWA-161B22?style=flat-square&logo=pwa&logoColor=5A0FC8) |
 | **Data, Validation & Infra** | ![Upstash Redis](https://img.shields.io/badge/Upstash_Redis-161B22?style=flat-square&logo=redis&logoColor=00E9A3) ![Zod](https://img.shields.io/badge/Zod-161B22?style=flat-square&logo=zod&logoColor=3E67B1) ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=E6EDF3) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) |
 
----
-
-### GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sh1b3r&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&rank_icon=github" height="155" alt="Sh1b3r GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sh1b3r&layout=compact&bg_color=0D1117&border_color=30363D&title_color=E6EDF3&text_color=8B949E" height="155" alt="Sh1b3r Top Languages" />
-</div>
